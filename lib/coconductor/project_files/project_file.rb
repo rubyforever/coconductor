@@ -3,6 +3,8 @@
 module Coconductor
   module ProjectFiles
     class ProjectFile < Licensee::ProjectFiles::ProjectFile
+      alias_method :path, :filename
+
       def code_of_conduct
         if matcher
           matcher.match

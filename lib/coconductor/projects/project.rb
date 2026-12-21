@@ -13,8 +13,8 @@ module Coconductor
         return @code_of_conduct_file if defined? @code_of_conduct_file
         return if files.nil? || files.empty?
 
-        file = find_files do |filename|
-          ProjectFiles::CodeOfConductFile.name_score(filename)
+        file = find_files do |name_or_dir, name|
+          ProjectFiles::CodeOfConductFile.name_score(name || name_or_dir)
         end.first
 
         return unless file

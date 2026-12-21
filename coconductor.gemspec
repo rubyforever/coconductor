@@ -25,7 +25,8 @@ Gem::Specification.new do |spec|
   spec.executables   = spec.files.grep(%r{^bin/}) { |f| File.basename(f) }
   spec.require_paths = ['lib']
 
-  spec.add_dependency 'licensee', '~> 9.9', '>= 9.9.4'
+  spec.add_dependency 'licensee', '>= 9.9.4', '< 11.0'
+  spec.add_dependency 'rugged', '>= 0.24', '< 2.0'
   spec.add_dependency 'thor', '>= 0.18', '< 2.0'
   spec.add_dependency 'toml', '~> 0.2'
 
